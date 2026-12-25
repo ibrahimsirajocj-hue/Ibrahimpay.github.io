@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#00a859"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css"><title>IBRAHIMPAY</title></head><body>
+<div class="app-shell">
+<header class="header"><button class="logo" data-go="home"><span class="logo-mark">i</span><b>IBRAHIM<span>PAY</span></b></button><div class="head-right"><button class="head-icon" id="bell">♧<i></i></button><button class="userpic" id="profileTop">IS</button></div></header>
+<main>
+<section id="auth" class="auth"><div class="authbox"><div class="logo-mark big">i</div><h1>Welcome to IBRAHIMPAY</h1><p>Your everyday money app.</p><div class="demo">DEMO MODE · NO REAL MONEY</div><div class="switch"><button id="loginTab" class="selected">Log in</button><button id="signupTab">Sign up</button></div><form id="authForm"><label id="nameWrap" class="hide">Full name<input id="name" placeholder="Enter full name"></label><label>Email or phone number<input id="identity" required placeholder="Email or phone number"></label><label>Password<input id="pass" type="password" minlength="6" required placeholder="At least 6 characters"></label><button class="greenbtn wide" id="authSubmit">Log in</button></form><small>Use demo details only. Do not enter real banking credentials.</small></div></section>
+<section id="home" class="hide">
+<div class="greeting"><div><small id="greet">Good evening</small><h2 id="hello">Hi, Ibrahim 👋</h2></div><button class="help-pill" id="helpBtn">Help ?</button></div>
+<div class="wallet"><div class="wallet-head"><span>Available Balance <button id="eye">◉</button></span><button class="addmoney" data-go="add">＋ Add Money</button></div><div class="amount" id="balance">₦25,000.00</div><div class="wallet-foot"><span>IBRAHIMPAY WALLET</span><span id="walletId">IBP-DEMO</span></div></div>
+<div class="account-strip"><div><small>Wallet account</small><b id="accountNo">Demo account</b></div><button id="copyAccount">Copy</button><span class="strip-divider"></span><div><small>Transactions</small><b data-go="activity">View all ›</b></div></div>
+<div class="services-wrap">
+<div class="services services-primary">
+<button data-go="transfer"><i class="ico filled ib-logo">IB</i><span>To IBRAHIMPAY</span></button>
+<button data-go="transfer"><i class="ico filled"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 15h30M9 24h30M9 33h30M13 9h22v30H13z"/></svg></i><span>To Bank</span></button>
+<button data-go="savings"><i class="ico filled"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7c-5 0-8 4-8 9s3 8 8 8 8-3 8-8-3-9-8-9ZM9 40c1-8 6-12 15-12s14 4 15 12H9Z"/><path d="M24 28v12M17 34h14"/></svg></i><span>Save</span></button>
+<button data-go="loan"><i class="ico filled"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7v34M34 14c-3-4-19-5-20 3-1 9 19 5 19 14 0 8-16 10-22 3"/></svg></i><span>Loan</span></button>
+</div>
+<div class="services services-secondary">
+<button data-go="airtime"><i class="ico outline"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 9c-3 0-5 3-5 6 0 13 12 25 25 25 3 0 6-2 6-5l-1-6-9-4-5 5c-5-2-9-6-11-11l5-5-4-9-6-1Z"/></svg></i><span>Airtime</span></button>
+<button data-go="data"><i class="ico outline"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="5" width="22" height="38" rx="4"/><path d="M20 11h8M21 37h6M22 19l-3 6h5l-2 6 7-9h-5l2-3"/></svg></i><span>Data</span></button>
+<button data-go="bills"><i class="ico outline"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="m19 13 5 4 5-4 2 7 6 4-6 4-2 7-5-4-5 4-2-7-6-4 6-4 2-7Z"/></svg></i><span>Betting</span></button>
+<button data-go="bills"><i class="ico outline"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="13" width="34" height="24" rx="4"/><path d="M16 8h16M18 37v4M30 37v4M14 20h20v11H14z"/></svg></i><span>TV</span></button>
+<button data-go="bills"><i class="ico outline"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 25c5-8 11-8 16 0s11 8 16 0M8 18c5-8 11-8 16 0s11 8 16 0M8 32c5-8 11-8 16 0s11 8 16 0"/></svg></i><span>OWealth</span></button>
+<button data-go="loan"><i class="ico outline"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7c-5 0-8 4-8 9s3 8 8 8 8-3 8-8-3-9-8-9ZM9 41c1-8 6-12 15-12s14 4 15 12H9Z"/></svg></i><span>Loan Center</span></button>
+<button data-go="invite"><i class="ico outline"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="15" r="6"/><circle cx="32" cy="18" r="5"/><path d="M5 39c1-8 5-12 12-12s11 4 12 12M28 29c7-2 13 2 15 9"/></svg></i><span>Invitation</span></button>
+<button data-go="more"><i class="ico outline more-dots"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="10" cy="24" r="3"/><circle cx="24" cy="24" r="3"/><circle cx="38" cy="24" r="3"/></svg></i><span>More</span></button>
+</div></div>
+<div class="promo-row"><div><b>Save & Earn More</b><small>Build a saving habit with IBRAHIMPAY</small></div><button data-go="savings">Explore ›</button></div>
+<div class="promo-card"><div><span class="promo-tag">SMART SAVINGS</span><h3>Make your money grow.</h3><p>Set a goal and track your progress.</p><button data-go="savings">Start saving</button></div><div class="promo-art">₦</div></div>
+<div class="section-title"><h3>Recent transactions</h3><button data-go="activity">See all</button></div><div id="recent" class="list"></div>
+</section>
+<section id="screen" class="hide"><div class="screen-head"><button id="back">‹</button><div><small>IBRAHIMPAY</small><h2 id="screenTitle">Transfer</h2></div></div><div id="screenBody"></div></section>
+</main>
+<nav id="nav" class="bottom hide"><button class="active" data-go="home"><b>⌂</b>Home</button><button data-go="rewards"><b>♢</b>Rewards</button><button data-go="activity"><b>↔</b>Activity</button><button data-go="cards"><b>▣</b>Cards</button><button data-go="profile"><b>♙</b>Me</button></nav>
+<div id="toast" class="toast"></div></div><script src="app.js"></script></body></html>
