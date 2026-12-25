@@ -1,2 +1,2 @@
-# Ibrahimpay.github.io
+# ibrahimpay.github.io
 Banking and financial markets
