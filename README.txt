@@ -1,0 +1,1 @@
+IBRAHIMPAY v2 demo. Extract and open index.html, preferably using VS Code Live Server. All transactions are simulated and stored locally. Not a real banking app; do not enter real credentials or accept customer funds.
